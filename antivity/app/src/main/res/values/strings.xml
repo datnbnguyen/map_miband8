@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Band8Nav</string>
+    <string name="nav_listener_label">Band8Nav - Đọc chỉ đường Maps</string>
+    <string name="channel_turn_alerts_name">Chỉ đường Band 8</string>
+    <string name="channel_turn_alerts_desc">Thông báo ngã rẽ tối ưu cho màn hình Xiaomi Smart Band 8</string>
+</resources>
